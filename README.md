@@ -7,11 +7,11 @@
 >
 > ```toml
 > [dependencies]
-> llm = "^0.2.1"
+> llm = "^0.2.2"
 > ```
 >
 > Without an index, the direct git dependency:
-> `llm = "git+https://github.com/ray-language/llm@v0.2.1"`.
+> `llm = "git+https://github.com/ray-language/llm@v0.2.2"`.
 
 
 Una conversación con un modelo, con herramientas y con respuesta por partes, escrita en raylang
@@ -26,7 +26,7 @@ Paquete adicional, como `net` o `db`. Se añade desde el índice con `ray add ll
 
 ```toml
 [dependencies]
-llm = "^0.1.0"
+llm = "^0.2"
 ```
 
 Dentro del monorepo de raylang se puede usar la ruta (`llm = "path:../raylang/packages/llm"`).
